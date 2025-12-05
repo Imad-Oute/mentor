@@ -60,6 +60,20 @@ This project is built with:
 - shadcn-ui
 - Tailwind CSS
 
+## 🎨 Motion System
+
+This project uses a layered motion architecture to ensure premium feel and high performance:
+
+- **Framer Motion**: Complex layout animations, page transitions, and gestures.
+- **Lenis**: Smooth scrolling for a luxury feel.
+- **Tailwind CSS**: High-performance CSS transitions for micro-interactions.
+- **Lazy Loading**: Heavy libraries (GSAP, Lottie) are loaded only when needed.
+
+**Performance Budget**:
+- Initial JS Bundle impact: < 150KB
+- FPS Target: 60fps on mid-range devices
+- Accessibility: All animations respect `prefers-reduced-motion`
+
 ## How can I deploy this project?
 
 Simply open [Lovable](https://lovable.dev/projects/365b9d56-086d-41c0-baa2-6015bf878fcd) and click on Share -> Publish.

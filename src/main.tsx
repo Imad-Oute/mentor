@@ -1,6 +1,7 @@
 import { createRoot } from "react-dom/client";
 import App from "./App.tsx";
 import "./index.css";
+import "./styles/animations.css";
 import { validateEnvironment, logEnvironmentConfig } from "./lib/envValidator";
 
 // Validate environment on app startup
