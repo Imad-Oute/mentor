@@ -98,9 +98,6 @@ const Footer = () => {
             <p className="text-sm text-muted-foreground">
               © 2025 MyMentor. All rights reserved.
             </p>
-            <p className="text-sm text-muted-foreground mt-2 md:mt-0">
-              Powered by Huawei Cloud
-            </p>
           </div>
         </div>
       </div>

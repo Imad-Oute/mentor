@@ -87,16 +87,11 @@ const Home = () => {
             animate="animate"
             variants={fadeIn}
           >
-            <div className="inline-flex items-center px-4 py-2 rounded-full bg-secondary border border-border text-sm">
-              <Shield className="h-4 w-4 mr-2 text-accent" />
-              Powered by Huawei Cloud
-            </div>
-            
             <h1 className="text-5xl md:text-7xl font-bold leading-tight">
               Get Mentored Like a{" "}
               <span className="text-gradient">Billionaire</span>
             </h1>
-            
+
             <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
               Two AI systems. One ecosystem. Strategic guidance that thinks—and a digital team that executes.
             </p>
