@@ -5,6 +5,7 @@ import { Card } from "@/components/ui/card";
 import { ArrowRight, Target, Zap, Shield, Brain, Cog, CheckCircle2 } from "lucide-react";
 import { Link, useNavigate } from "react-router-dom";
 import { useAuth } from "@/context/AuthContext";
+import { fadeInUp, staggerContainer, viewportConfig } from "@/lib/animations";
 
 const Home = () => {
   const { user, loading } = useAuth();
@@ -16,11 +17,6 @@ const Home = () => {
       navigate("/dashboard", { replace: true });
     }
   }, [user, loading, navigate]);
-  const fadeIn = {
-    initial: { opacity: 0, y: 20 },
-    animate: { opacity: 1, y: 0 },
-    transition: { duration: 0.6 }
-  };
 
   const problems = [
     {
@@ -83,9 +79,8 @@ const Home = () => {
         <div className="container mx-auto max-w-6xl relative z-10">
           <motion.div
             className="text-center space-y-8"
-            initial="initial"
-            animate="animate"
-            variants={fadeIn}
+            {...fadeInUp}
+            transition={{ duration: 0.6 }}
           >
             <h1 className="text-5xl md:text-7xl font-bold leading-tight">
               Get Mentored Like a{" "}
