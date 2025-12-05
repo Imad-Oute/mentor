@@ -1,0 +1,29 @@
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4F46E5;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#8B5CF6;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Abstract M with upward arrow and neural nodes -->
+  <path d="M 60 140 L 60 60 L 100 100 L 140 60 L 140 140" 
+        stroke="url(#gradient)" 
+        stroke-width="16" 
+        stroke-linecap="round" 
+        stroke-linejoin="round" 
+        fill="none"/>
+  
+  <!-- Neural network nodes -->
+  <circle cx="60" cy="60" r="8" fill="url(#gradient)"/>
+  <circle cx="100" cy="100" r="8" fill="url(#gradient)"/>
+  <circle cx="140" cy="60" r="8" fill="url(#gradient)"/>
+  
+  <!-- Upward arrow element at center -->
+  <path d="M 100 90 L 100 70 M 92 78 L 100 70 L 108 78" 
+        stroke="url(#gradient)" 
+        stroke-width="4" 
+        stroke-linecap="round" 
+        stroke-linejoin="round" 
+        fill="none"/>
+</svg>
