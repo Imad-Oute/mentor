@@ -1,0 +1,45 @@
+erDiagram
+    users ||--o{ mentor_sessions : "has many"
+    users ||--o{ assistant_tasks : "has many"
+    users ||--o{ webhook_logs : "has many"
+
+    users {
+        uuid id PK
+        text email UK
+        text full_name
+        text plan "default 'free'"
+        timestamp created_at
+        timestamp updated_at
+    }
+
+    mentor_sessions {
+        uuid id PK
+        uuid user_id FK
+        text mentor_type
+        jsonb transcript "default []"
+        timestamp created_at
+        timestamp updated_at
+    }
+
+    assistant_tasks {
+        uuid id PK
+        uuid user_id FK
+        text title
+        text type
+        jsonb payload
+        text status "default 'queued'"
+        jsonb result
+        timestamp created_at
+        timestamp updated_at
+    }
+
+    webhook_logs {
+        uuid id PK
+        text event
+        jsonb payload
+        text mentor_type
+        uuid user_id FK "nullable"
+        text status "default 'pending'"
+        text error_message
+        timestamp created_at
+    }

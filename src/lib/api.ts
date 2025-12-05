@@ -72,7 +72,7 @@ export async function sendMentorMessage(
 
     // Provide user-friendly error message
     let errorMessage = "Failed to send message. Please check your connection and try again.";
-    
+
     if (error.message?.includes("not configured") || error.message?.includes("Webhook URL")) {
       errorMessage = "Webhook URL not configured. Please check your environment variables.";
     } else if (error.message?.includes("timeout")) {
@@ -82,7 +82,7 @@ export async function sendMentorMessage(
     } else if (error.message) {
       errorMessage = error.message;
     }
-    
+
     throw new Error(errorMessage);
   }
 }
@@ -96,40 +96,24 @@ export async function saveMessageToSupabase(
   content: string
 ) {
   const { supabase } = await import("./supabaseClient");
-  
+
   if (!supabase || !import.meta.env.VITE_SUPABASE_URL) {
     console.warn("Supabase not configured, skipping message save");
     return;
   }
 
-  const { data, error } = await supabase
-    .from("mentor_sessions")
-    .select("transcript")
-    .eq("id", sessionId)
-    .single();
+  // Insert directly into messages table (new normalized schema)
+  const { error } = await supabase
+    .from("messages")
+    .insert({
+      session_id: sessionId,
+      role,
+      content,
+    } as any); // Type assertion for new schema
 
   if (error) {
-    console.error("Error fetching session:", error);
+    console.error("Error saving message:", error);
     throw error;
-  }
-
-  const transcript = data?.transcript || [];
-  const newMessage = {
-    role,
-    content,
-    timestamp: new Date().toISOString(),
-  };
-
-  const { error: updateError } = await supabase
-    .from("mentor_sessions")
-    .update({
-      transcript: [...transcript, newMessage],
-    })
-    .eq("id", sessionId);
-
-  if (updateError) {
-    console.error("Error updating session:", updateError);
-    throw updateError;
   }
 }
 
@@ -169,8 +153,8 @@ export async function getOrCreateSession(
     .insert({
       user_id: userId,
       mentor_type: mentorType,
-      transcript: [],
-    })
+      // transcript field removed - messages now in separate table
+    } as any) // Explicit type cast to fix TypeScript inference
     .select("id")
     .single();
 

@@ -74,6 +74,9 @@ create policy "Users can view own profile" on users
 create policy "Users can update own profile" on users
   for update using (auth.uid() = id);
 
+create policy "Users can create own profile" on users
+  for insert with check (auth.uid() = id);
+
 -- Mentor sessions policies
 create policy "Users can view own sessions" on mentor_sessions
   for select using (auth.uid() = user_id);

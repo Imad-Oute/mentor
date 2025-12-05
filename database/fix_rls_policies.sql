@@ -1,18 +1,15 @@
 -- Fix RLS policies to allow user creation
--- Run this in your Supabase SQL editor after running schema.sql
+-- Run this in your Supabase SQL editor
 
--- Allow anyone to insert users (for development/testing)
--- In production, you might want to restrict this or use Supabase Auth triggers
-CREATE POLICY IF NOT EXISTS "Allow user creation" ON users
+-- Drop the overly permissive policy if it exists
+DROP POLICY IF EXISTS "Allow user creation" ON users;
+
+-- Create proper policy that only allows users to create their own profile
+-- This ensures auth.uid() matches the id being inserted
+CREATE POLICY IF NOT EXISTS "Users can create own profile" ON users
   FOR INSERT
-  WITH CHECK (true);
+  WITH CHECK (auth.uid() = id);
 
--- Alternative: If you want to restrict to authenticated users only, use:
--- DROP POLICY IF EXISTS "Allow user creation" ON users;
--- CREATE POLICY "Users can create own profile" ON users
---   FOR INSERT
---   WITH CHECK (auth.uid() = id);
-
--- Note: The existing policies already handle SELECT and UPDATE correctly
--- This only adds the missing INSERT policy
+-- Note: This policy is secure and production-ready
+-- Users can only insert a row where their auth.uid() matches the id column
 

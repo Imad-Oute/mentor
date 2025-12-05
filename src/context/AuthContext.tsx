@@ -83,7 +83,7 @@ export const AuthProvider = ({ children }: AuthProviderProps) => {
             email: data.user.email,
             full_name: fullName,
             plan: "free",
-          });
+          } as any); // Type assertion for new schema
 
           if (dbError && dbError.code !== "23505") {
             // Ignore duplicate key errors (user already exists)
