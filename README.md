@@ -231,7 +231,7 @@ graph TB
 
 This project is **proprietary software** and is not licensed for commercial use or redistribution.
 
-**© 2025 Imad Oute. All rights reserved.**
+**© 2025 Imad Outemgount. All rights reserved.**
 
 For inquiries about the project or potential collaborations, please contact me directly.
 
@@ -241,7 +241,7 @@ For inquiries about the project or potential collaborations, please contact me d
 
 <div align="center">
 
-**Imad Oute**
+**Imad Outemgount**
 
 Founder & Developer
 
