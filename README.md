@@ -28,7 +28,7 @@
     <img src="https://img.shields.io/github/forks/Imad-Oute/mentor?style=for-the-badge&logo=github&color=blue" alt="GitHub Forks" />
   </a>
   <a href="#-license">
-    <img src="https://img.shields.io/badge/License-Portfolio-red?style=for-the-badge" alt="License" />
+    <img src="https://img.shields.io/badge/License-Private-red?style=for-the-badge" alt="License" />
   </a>
   <a href="https://github.com/Imad-Oute/mentor/issues">
     <img src="https://img.shields.io/github/issues/Imad-Oute/mentor?style=for-the-badge&logo=github" alt="Issues" />
@@ -58,10 +58,10 @@
 
 ---
 
-<p align="center">
+<!-- <p align="center">
   <strong>A portfolio project showcasing an AI-first entrepreneurial operating system</strong><br/>
   Built to demonstrate advanced full-stack development, AI integration, and modern web technologies.
-</p>
+</p> -->
 
 ## 📚 Table of Contents
 
@@ -77,7 +77,7 @@
 
 ## 💡 About
 
-**MyMentor** is a full-stack AI-powered platform demonstrating modern web development practices and advanced AI integration. This portfolio project addresses two critical entrepreneurial challenges through a dual-system architecture:
+**MyMentor** is a full-stack AI-powered platform that addresses two critical entrepreneurial challenges through a dual-system architecture:
 
 **🧠 The AI Mentor (The Brain)** - A 24/7 strategic advisor with contextual memory that applies business frameworks, tracks goals, and provides personalized insights.
 
@@ -229,7 +229,7 @@ graph TB
 
 ## � License
 
-This project is a **personal portfolio piece** and is not licensed for commercial use or redistribution.
+This project is **proprietary software** and is not licensed for commercial use or redistribution.
 
 **© 2025 Imad Oute. All rights reserved.**
 
@@ -243,7 +243,7 @@ For inquiries about the project or potential collaborations, please contact me d
 
 **Imad Oute**
 
-Portfolio Project Developer
+Founder & Developer
 
 [![GitHub](https://img.shields.io/badge/GitHub-Imad--Oute-181717?style=for-the-badge&logo=github)](https://github.com/Imad-Oute)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/imad-outemgount/)
