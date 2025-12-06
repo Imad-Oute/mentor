@@ -123,9 +123,7 @@ const Navbar = ({ variant = "marketing" }: NavbarProps) => {
       <div className={isAppVariant ? "px-6" : "container mx-auto px-4"}>
         <div className="flex items-center justify-between h-16 md:h-20">
           <Link to="/" className="flex items-center space-x-2">
-            <div className="w-8 h-8 rounded-lg bg-gradient-primary flex items-center justify-center">
-              <span className="text-white font-bold text-lg">M</span>
-            </div>
+            <img src="/logo.png" alt="MyMentor Logo" className="h-8 w-auto" />
             <span className="text-xl font-bold">MyMentor</span>
           </Link>
 
@@ -135,9 +133,8 @@ const Navbar = ({ variant = "marketing" }: NavbarProps) => {
               <Link
                 key={link.to}
                 to={link.to}
-                className={`text-sm font-medium transition-colors ${
-                  location.pathname === link.to ? "text-primary" : "text-muted-foreground"
-                } ${isAppVariant ? "hover:text-primary" : "hover:text-primary"}`}
+                className={`text-sm font-medium transition-colors ${location.pathname === link.to ? "text-primary" : "text-muted-foreground"
+                  } ${isAppVariant ? "hover:text-primary" : "hover:text-primary"}`}
               >
                 {link.label}
               </Link>
@@ -183,9 +180,8 @@ const Navbar = ({ variant = "marketing" }: NavbarProps) => {
                 <Link
                   key={link.to}
                   to={link.to}
-                  className={`text-sm font-medium transition-colors hover:text-primary ${
-                    location.pathname === link.to ? "text-primary" : "text-muted-foreground"
-                  }`}
+                  className={`text-sm font-medium transition-colors hover:text-primary ${location.pathname === link.to ? "text-primary" : "text-muted-foreground"
+                    }`}
                   onClick={() => setIsMobileMenuOpen(false)}
                 >
                   {link.label}

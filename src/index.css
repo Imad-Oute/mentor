@@ -47,41 +47,51 @@ All colors MUST be HSL.
 
 @layer base {
   :root {
-    --background: 0 0% 5%;
-    --foreground: 0 0% 96%;
+    /* MyMentor Color Palette */
+    /* Primary Dark #1E2730 - Main background */
+    --background: 210 23% 15%;
+    --foreground: 0 0% 98%;
 
-    --card: 0 0% 8%;
-    --card-foreground: 0 0% 96%;
+    /* Cards use slightly lighter shade for depth */
+    --card: 210 23% 18%;
+    --card-foreground: 0 0% 98%;
 
-    --popover: 0 0% 8%;
-    --popover-foreground: 0 0% 96%;
+    --popover: 210 23% 18%;
+    --popover-foreground: 0 0% 98%;
 
-    --primary: 244 68% 63%;
+    /* Primary Blue #0066FF */
+    --primary: 216 100% 50%;
     --primary-foreground: 0 0% 100%;
 
-    --secondary: 0 0% 12%;
-    --secondary-foreground: 0 0% 96%;
+    /* Secondary uses Primary Dark with slight variation */
+    --secondary: 210 23% 20%;
+    --secondary-foreground: 0 0% 98%;
 
-    --muted: 0 0% 12%;
-    --muted-foreground: 0 0% 60%;
+    /* Muted uses Secondary Gray #DDE1E6 with reduced opacity for dark mode */
+    --muted: 210 23% 22%;
+    --muted-foreground: 210 17% 70%;
 
-    --accent: 182 100% 40%;
+    /* Accent - complementary blue shade */
+    --accent: 200 100% 45%;
     --accent-foreground: 0 0% 100%;
 
     --destructive: 4 90% 58%;
     --destructive-foreground: 0 0% 100%;
 
-    --border: 0 0% 15%;
-    --input: 0 0% 15%;
-    --ring: 244 68% 63%;
+    /* Borders use Secondary Gray adapted for dark mode */
+    --border: 210 17% 30%;
+    --input: 210 17% 25%;
+    --ring: 216 100% 50%;
 
     --radius: 1rem;
 
-    --gradient-primary: linear-gradient(135deg, hsl(244, 68%, 63%), hsl(182, 100%, 40%));
-    --gradient-subtle: linear-gradient(180deg, hsl(0, 0%, 5%), hsl(0, 0%, 8%));
-    
-    --shadow-glow: 0 0 40px hsl(244 68% 63% / 0.3);
-    --shadow-accent-glow: 0 0 40px hsl(182 100% 40% / 0.3);
+    /* Gradients using Primary Blue #0066FF */
+    --gradient-primary: linear-gradient(135deg, hsl(216, 100%, 50%), hsl(200, 100%, 45%));
+    --gradient-subtle: linear-gradient(180deg, hsl(210, 23%, 15%), hsl(210, 23%, 18%));
+
+    /* Shadow glows using Primary Blue */
+    --shadow-glow: 0 0 40px hsl(216 100% 50% / 0.3);
+    --shadow-accent-glow: 0 0 40px hsl(200 100% 45% / 0.3);
   }
 }
 
@@ -89,13 +99,13 @@ All colors MUST be HSL.
   .text-gradient {
     @apply bg-clip-text text-transparent bg-gradient-to-r from-primary to-accent;
   }
-  
+
   .gradient-border {
     position: relative;
     background: hsl(var(--card));
     border-radius: var(--radius);
   }
-  
+
   .gradient-border::before {
     content: '';
     position: absolute;
@@ -106,6 +116,153 @@ All colors MUST be HSL.
     -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
     -webkit-mask-composite: xor;
     mask-composite: exclude;
+  }
+
+  /* Premium Shadows */
+  .shadow-premium {
+    box-shadow: 0 4px 24px rgba(0, 102, 255, 0.1),
+      0 2px 8px rgba(0, 0, 0, 0.16);
+  }
+
+  .shadow-premium-lg {
+    box-shadow: 0 8px 40px rgba(0, 102, 255, 0.12),
+      0 4px 16px rgba(0, 0, 0, 0.16);
+  }
+
+  .shadow-premium-xl {
+    box-shadow: 0 12px 60px rgba(0, 102, 255, 0.15),
+      0 6px 24px rgba(0, 0, 0, 0.16);
+  }
+
+  /* Glassmorphism */
+  .glass {
+    background: rgba(30, 39, 48, 0.7);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(221, 225, 230, 0.1);
+  }
+
+  .glass-strong {
+    background: rgba(30, 39, 48, 0.85);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(221, 225, 230, 0.15);
+  }
+
+  /* Blue Glow Effects */
+  .glow-blue {
+    box-shadow: 0 0 20px rgba(0, 102, 255, 0.3),
+      0 0 40px rgba(0, 102, 255, 0.15);
+  }
+
+  .glow-blue-strong {
+    box-shadow: 0 0 30px rgba(0, 102, 255, 0.4),
+      0 0 60px rgba(0, 102, 255, 0.2);
+  }
+
+  /* Hover Glow */
+  .hover-glow {
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+  }
+
+  .hover-glow:hover {
+    box-shadow: 0 0 24px rgba(0, 102, 255, 0.4),
+      0 0 48px rgba(0, 102, 255, 0.2);
+    transform: translateY(-2px);
+  }
+
+  /* Parallax Transform */
+  .parallax-hover {
+    transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .parallax-hover:hover {
+    transform: translateY(-8px) scale(1.02);
+  }
+
+  /* Magnetic Effect */
+  .magnetic {
+    transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  /* Gradient Overlay */
+  .gradient-overlay {
+    position: relative;
+  }
+
+  .gradient-overlay::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, rgba(0, 102, 255, 0.1), rgba(0, 200, 255, 0.05));
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    pointer-events: none;
+  }
+
+  .gradient-overlay:hover::after {
+    opacity: 1;
+  }
+
+  /* Smooth Rounded Corners */
+  .rounded-premium {
+    border-radius: 16px;
+  }
+
+  .rounded-premium-lg {
+    border-radius: 20px;
+  }
+
+  /* Animated Gradient Background */
+  .animated-gradient {
+    background: linear-gradient(135deg,
+        hsl(216, 100%, 50%),
+        hsl(200, 100%, 45%),
+        hsl(216, 100%, 50%));
+    background-size: 200% 200%;
+    animation: gradient-shift 3s ease infinite;
+  }
+
+  @keyframes gradient-shift {
+
+    0%,
+    100% {
+      background-position: 0% 50%;
+    }
+
+    50% {
+      background-position: 100% 50%;
+    }
+  }
+
+  /* Shimmer Effect */
+  .shimmer {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .shimmer::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg,
+        transparent,
+        rgba(255, 255, 255, 0.1),
+        transparent);
+    animation: shimmer 2s infinite;
+  }
+
+  @keyframes shimmer {
+    0% {
+      left: -100%;
+    }
+
+    100% {
+      left: 100%;
+    }
   }
 }
 
@@ -118,7 +275,9 @@ All colors MUST be HSL.
     @apply bg-background text-foreground;
   }
 
-  html, body, #root {
+  html,
+  body,
+  #root {
     height: 100%;
   }
 

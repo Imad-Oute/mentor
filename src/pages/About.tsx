@@ -31,10 +31,10 @@ const About = () => {
   ];
 
   const roadmap = [
-    { year: "2024 Q1", milestone: "MyMentor Beta Launch" },
-    { year: "2024 Q2", milestone: "AI Assistant Integration" },
-    { year: "2024 Q3", milestone: "Enterprise Features" },
-    { year: "2024 Q4", milestone: "Mobile Apps & API" }
+    { year: "2026 Q1", milestone: "MyMentor Beta Launch" },
+    { year: "2026 Q2", milestone: "AI Assistant Integration" },
+    { year: "2026 Q3", milestone: "Enterprise Features" },
+    { year: "2026 Q4", milestone: "Mobile Apps & API" }
   ];
 
   return (
