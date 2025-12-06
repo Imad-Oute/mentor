@@ -1,20 +1,23 @@
 # ============================================
-# Root Level Files (Ignore all except README.md)
+# Root Level Files (Only track specific folders and README.md)
 # ============================================
+# Ignore everything in root
 *
-!/README.md
-!/src/
+
+# Allow only these folders
+!/database/
+!/db_analysis/
+!/docs/
 !/public/
-!/index.html
-!/.gitignore
-!/.env.example
-!/package.json
-!/package-lock.json
-!/tsconfig.json
-!/vite.config.ts
-!/tailwind.config.ts
-!/postcss.config.js
-!/eslint.config.js
+!/server/
+!/src/
+
+# Allow only README.md
+!/README.md
+
+# Re-ignore these even if in allowed folders
+node_modules/
+dist/
 
 # ============================================
 # Environment Variables & Secrets

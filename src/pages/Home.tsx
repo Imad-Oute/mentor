@@ -141,7 +141,7 @@ const Home = () => {
             </motion.div>
 
             {/* Hero Banner with Parallax */}
-            <motion.div
+            {/* <motion.div
               className="pt-12"
               initial={{ opacity: 0, y: 60 }}
               animate={{ opacity: 1, y: 0 }}
@@ -153,7 +153,7 @@ const Home = () => {
                 transition={{ duration: 0.3 }}
               >
                 <motion.img
-                  src="/MyMentor Hero Banner.png"
+                  src="/readmebannerimage.png"
                   alt="MyMentor Platform Interface"
                   className="w-full h-auto"
                   animate={{
@@ -167,7 +167,7 @@ const Home = () => {
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-background/50 to-transparent pointer-events-none" />
               </motion.div>
-            </motion.div>
+            </motion.div> */}
           </motion.div>
         </div>
       </section>

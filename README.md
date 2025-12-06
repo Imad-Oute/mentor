@@ -299,8 +299,10 @@ graph TB
 
 ## 📸 Screenshots
 
-> *Coming soon - Screenshots of the application interface, animations, and key features*
-
+<!-- > *Coming soon - Screenshots of the application interface, animations, and key features* -->
+<img src="/public/screenshots/home page - part 1.png" alt="MyMentor Platform Interface">
+<img src="/public/screenshots/part 2.png" alt="MyMentor Platform Interface">
+<img src="/public/screenshots/part 3.png" alt="MyMentor Platform Interface">
 ---
 
 ## � License
@@ -337,11 +339,7 @@ Portfolio Project Developer
 
 </div>
 
-## 📄 License
 
-MIT License - see [LICENSE](LICENSE) for details.
-
----
 
 <div align="center">
 
