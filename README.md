@@ -21,6 +21,21 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/Imad-Oute/mentor/stargazers">
+    <img src="https://img.shields.io/github/stars/Imad-Oute/mentor?style=for-the-badge&logo=github&color=yellow" alt="GitHub Stars" />
+  </a>
+  <a href="https://github.com/Imad-Oute/mentor/network/members">
+    <img src="https://img.shields.io/github/forks/Imad-Oute/mentor?style=for-the-badge&logo=github&color=blue" alt="GitHub Forks" />
+  </a>
+  <a href="#-license">
+    <img src="https://img.shields.io/badge/License-Portfolio-red?style=for-the-badge" alt="License" />
+  </a>
+  <a href="https://github.com/Imad-Oute/mentor/issues">
+    <img src="https://img.shields.io/github/issues/Imad-Oute/mentor?style=for-the-badge&logo=github" alt="Issues" />
+  </a>
+</p>
+
+<p align="center">
   <a href="https://react.dev">
     <img src="https://img.shields.io/badge/React-18.3-61DAFB?style=flat-square&logo=react&logoColor=white" alt="React" />
   </a>
@@ -36,6 +51,7 @@
   <a href="https://gsap.com">
     <img src="https://img.shields.io/badge/GSAP-Animations-88CE02?style=flat-square&logo=greensock&logoColor=white" alt="GSAP" />
   </a>
+  <img src="https://img.shields.io/badge/PRs-Welcome-brightgreen?style=flat-square" alt="PRs Welcome" />
 </p>
 
 </div>
@@ -50,10 +66,10 @@
 ## 📚 Table of Contents
 
 - [💡 About](#-about)
+- [🎯 Why MyMentor?](#-why-mymentor)
 - [✨ Features](#-features)
 - [🏗️ Architecture](#️-architecture)
 - [⚡ Tech Stack](#-tech-stack)
-- [📸 Screenshots](#-screenshots)
 - [📄 License](#-license)
 - [📧 Contact](#-contact)
 
@@ -73,6 +89,51 @@
 - Premium UI/UX with GSAP animations and glassmorphism design
 - Enterprise security with Supabase Row-Level Security
 - Real-time data synchronization and PostgreSQL backend
+
+---
+
+## 🎯 Why MyMentor?
+
+<table>
+<tr>
+<td width="50%">
+
+### 🚀 **For Entrepreneurs**
+
+**The Problem**: Building a startup means wearing every hat—strategist, executor, marketer, developer. Most founders burn out not from lack of ideas, but from drowning in execution.
+
+**The Solution**: MyMentor gives you two AI systems working in tandem:
+- A strategic advisor that thinks like a seasoned mentor
+- An automation engine that executes like a full team
+
+</td>
+<td width="50%">
+
+### 💎 **For Developers**
+
+**The Showcase**: This isn't just another CRUD app. MyMentor demonstrates:
+- Advanced AI integration patterns
+- Real-time data synchronization
+- Professional-grade animations
+- Enterprise security practices
+- Scalable architecture design
+
+</td>
+</tr>
+</table>
+
+### ✨ What Makes It Different?
+
+| Traditional Tools | MyMentor |
+|------------------|----------|
+| Generic AI chatbots | Contextual memory across sessions |
+| Separate automation platforms | Unified AI mentor + executor |
+| Basic UI frameworks | Premium glassmorphism + GSAP animations |
+| Simple auth | Enterprise Row-Level Security |
+| Static responses | Strategic frameworks (SWOT, OKRs, ICE) |
+
+> [!IMPORTANT]
+> MyMentor isn't trying to replace human mentors—it's designed to democratize access to strategic guidance and free up your time for high-value work.
 
 ---
 
@@ -170,43 +231,6 @@ graph TB
 
 ---
 
-## 📸 Screenshots
-
-<div align="center">
-
-### 🏠 Hero Section & Brand Identity
-
-<img src="https://raw.githubusercontent.com/Imad-Oute/mentor/upgrade-v3/public/screenshots/home%20page%20-%20part%201.png" alt="MyMentor Hero Section" width="100%">
-
-**Premium Landing Experience**
-
-The landing page showcases MyMentor's dual-system architecture with a bold hero section, featuring premium glassmorphism design, gradient accents, and the clear value proposition: *"The Brain that thinks. The Hands that execute."*
-
----
-
-### 🧠 AI Mentor & Strategic Features
-
-<img src="https://raw.githubusercontent.com/Imad-Oute/mentor/upgrade-v3/public/screenshots/part%202.png" alt="AI Mentor Features" width="100%">
-
-**Strategic Advisor Interface**
-
-Visual representation of the AI Mentor's capabilities with feature cards highlighting contextual memory, strategic frameworks, and goal tracking. Built with smooth scroll-triggered GSAP animations and responsive glassmorphic cards.
-
----
-
-### ⚡ AI Executor & Workflow Automation
-
-<img src="https://raw.githubusercontent.com/Imad-Oute/mentor/upgrade-v3/public/screenshots/part%203.png" alt="AI Executor & Integrations" width="100%">
-
-**Automation Engine Showcase**
-
-AI Executor capabilities with workflow orchestration and integration showcase (n8n, Notion, CRM, Calendar). Features interactive Framer Motion micro-animations and premium shadcn/ui components.
-
-</div>
-
-> [!TIP]
-> The interface features smooth scrolling powered by **Lenis**, scroll-triggered animations with **GSAP**, and micro-interactions using **Framer Motion** for a premium user experience. All components are built with accessibility in mind using **Radix UI** primitives.
-
 ---
 
 ## � License
@@ -247,8 +271,8 @@ Portfolio Project Developer
 
 <div align="center">
 
-**Built for the founders who have no safety net — but infinite potential.**
+### ⭐ If you find this project valuable, consider giving it a star!
 
-[Website](https://mymentor.ai) • [Documentation](https://docs.mymentor.ai) • [Discord](https://discord.gg/mymentor)
+**Built for the founders who have no safety net — but infinite potential.**
 
 </div>
