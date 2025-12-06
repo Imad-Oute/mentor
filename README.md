@@ -368,13 +368,13 @@ Portfolio Project Developer
 
 ---
 
-<div align="center">
+<!-- <div align="center">
 
 **Built to showcase modern full-stack development with AI integration**
 
 *A demonstration of technical excellence, clean architecture, and premium user experience*
 
-</div>
+</div> -->
 
 
 
