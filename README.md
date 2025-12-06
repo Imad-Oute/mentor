@@ -53,7 +53,6 @@
 - [✨ Features](#-features)
 - [🏗️ Architecture](#️-architecture)
 - [⚡ Tech Stack](#-tech-stack)
-- [🎯 Project Highlights](#-project-highlights)
 - [📸 Screenshots](#-screenshots)
 - [📄 License](#-license)
 - [📧 Contact](#-contact)
@@ -62,73 +61,28 @@
 
 ## 💡 About
 
-**MyMentor** is a comprehensive full-stack application that demonstrates the integration of modern AI capabilities with enterprise-grade web development practices. This portfolio project showcases:
+**MyMentor** is a full-stack AI-powered platform demonstrating modern web development practices and advanced AI integration. This portfolio project addresses two critical entrepreneurial challenges through a dual-system architecture:
 
-- **AI Integration** - Dual AI system architecture with strategic advisor and execution assistant
-- **Real-time Communication** - WebSocket connections and live data synchronization
-- **Advanced Animations** - GSAP and Framer Motion for premium user experience
-- **Workflow Automation** - n8n integration for complex task orchestration
-- **Modern Architecture** - Clean code, TypeScript, and scalable design patterns
+**🧠 The AI Mentor (The Brain)** - A 24/7 strategic advisor with contextual memory that applies business frameworks, tracks goals, and provides personalized insights.
 
-### The Concept
+**⚡ The AI Executor (The Hands)** - An automation engine that handles repetitive tasks, integrates with productivity tools, and orchestrates complex workflows.
 
-MyMentor addresses two critical challenges in entrepreneurship:
-
-1. **Mentorship Scarcity** - Access to strategic guidance is limited and expensive
-2. **Execution Scarcity** - Manual tasks consume time that should be spent on high-value work
-
-The solution is a dual-system AI architecture:
-
-#### 🧠 The AI Mentor (The Brain)
-A 24/7 strategic advisor with contextual memory that:
-- Applies proven business frameworks
-- Tracks goals and progress
-- Provides personalized insights
-- Maintains conversation context
-
-#### ⚡ The AI Executor (The Hands)
-An automation engine that:
-- Handles repetitive tasks
-- Integrates with productivity tools
-- Orchestrates complex workflows
-- Frees up strategic thinking time
+### Key Capabilities
+- AI-powered mentorship with GPT-4 and contextual memory
+- Workflow automation via n8n integration
+- Premium UI/UX with GSAP animations and glassmorphism design
+- Enterprise security with Supabase Row-Level Security
+- Real-time data synchronization and PostgreSQL backend
 
 ---
 
 ## ✨ Features
 
-### Core Capabilities
-
-**🤖 AI-Powered Mentorship**
-- Real-time conversational AI with GPT-4 integration
-- Contextual memory across sessions
-- Strategic framework application (SWOT, OKRs, ICE scoring)
-- Performance analysis and insights
-
-**⚙️ Workflow Automation**
-- n8n integration for task orchestration
-- Webhook-based communication
-- Multi-step workflow execution
-- Integration with Notion, CRM, and calendars
-
-**🎨 Premium UI/UX**
-- Glassmorphism design system
-- GSAP scroll-triggered animations
-- Framer Motion micro-interactions
-- Lenis smooth scrolling
-- Responsive design with mobile optimization
-
-**🔐 Enterprise Security**
-- Row-level security (RLS) in Supabase
-- JWT authentication
-- Encrypted data storage
-- Environment-based configuration
-
-**📊 Data Management**
-- PostgreSQL database with optimized schema
-- Real-time subscriptions
-- Efficient query patterns
-- Data persistence and recovery
+- **🤖 AI Mentorship** - GPT-4 integration with contextual memory and strategic frameworks (SWOT, OKRs, ICE)
+- **⚙️ Automation** - n8n workflow orchestration with Notion, CRM, and calendar integrations
+- **🎨 Premium UI/UX** - Glassmorphism design, GSAP animations, Framer Motion, and Lenis smooth scrolling
+- **🔐 Security** - Supabase Row-Level Security, JWT authentication, and encrypted storage
+- **📊 Data** - PostgreSQL with real-time subscriptions and optimized query patterns
 
 ---
 
@@ -190,155 +144,68 @@ graph TB
     style D5 fill:#1E2730,stroke:#DDE1E6,stroke-width:1px,color:#F5F7FA
 ```
 
-### Key Design Decisions
+### Technical Approach
 
-**Frontend Architecture**
-- Component-based design with React 18
-- Custom hooks for state management
-- Centralized motion configuration
-- Responsive design system with Tailwind CSS
+**Frontend** - React 18 with TypeScript, custom hooks, Tailwind CSS, and centralized animation configuration.
 
-**Backend Architecture**
-- Supabase for backend-as-a-service
-- PostgreSQL with Row-Level Security
-- Real-time subscriptions for live updates
-- Edge functions for serverless compute
+**Backend** - Supabase BaaS with PostgreSQL, Row-Level Security, real-time subscriptions, and edge functions.
 
-**AI Integration**
-- Modular AI service layer
-- Webhook-based communication with n8n
-- Contextual memory management
-- Error handling and retry logic
-
-**Animation System**
-- GSAP for scroll-triggered animations
-- Framer Motion for component transitions
-- Lenis for smooth scrolling
-- Performance-optimized with reduced motion support
+**AI Layer** - Modular service architecture with webhook-based n8n communication and contextual memory management.
 
 ---
 
 ## ⚡ Tech Stack
 
-### Frontend
-- **React 18** - Modern UI framework with hooks
-- **TypeScript** - Type-safe development
-- **Vite** - Lightning-fast build tool
-- **Tailwind CSS** - Utility-first styling
-- **Framer Motion** - Animation library
-- **GSAP** - Professional-grade animations
-- **Lenis** - Smooth scrolling
-- **Radix UI** - Accessible component primitives
-- **shadcn/ui** - Beautiful component library
+**Frontend** - React 18, TypeScript, Vite, Tailwind CSS, Framer Motion, GSAP, Lenis, Radix UI, shadcn/ui
 
-### Backend & Database
-- **Supabase** - Backend-as-a-Service platform
-- **PostgreSQL** - Relational database
-- **Row-Level Security** - Database-level authorization
-- **Real-time Subscriptions** - Live data updates
-- **Edge Functions** - Serverless compute
+**Backend** - Supabase, PostgreSQL, Row-Level Security, Real-time Subscriptions, Edge Functions
 
-### AI & Automation
-- **OpenAI GPT-4** - Language model integration
-- **n8n** - Workflow automation platform
-- **Webhooks** - Event-driven architecture
-- **Vector Embeddings** - Semantic search capabilities
+**AI & Automation** - OpenAI GPT-4, n8n, Webhooks, Vector Embeddings
 
-### DevOps & Tools
-- **Git** - Version control
-- **GitHub** - Code hosting
-- **Vercel** - Frontend deployment
-- **ESLint** - Code linting
-- **TypeScript** - Static type checking
+**DevOps** - Git, GitHub, Vercel, ESLint
 
 ---
 
-## 🎯 Project Highlights
 
-### Technical Achievements
-
-**1. Advanced Animation System**
-- Implemented GSAP ScrollTrigger for narrative storytelling
-- Created custom Framer Motion variants
-- Built reusable animation components
-- Optimized for 60fps performance
-
-**2. AI Integration**
-- Designed dual-system AI architecture
-- Implemented contextual memory management
-- Built webhook communication layer
-- Created error handling and retry mechanisms
-
-**3. Premium UI/UX**
-- Designed glassmorphism component system
-- Implemented smooth scrolling with Lenis
-- Created responsive design system
-- Built accessible components with Radix UI
-
-**4. Database Design**
-- Normalized PostgreSQL schema
-- Implemented Row-Level Security policies
-- Optimized query performance
-- Built real-time subscription system
-
-**5. Developer Experience**
-- TypeScript for type safety
-- Modular component architecture
-- Centralized configuration
-- Comprehensive error handling
-
-### Code Quality
-
-- **Type Safety** - 100% TypeScript coverage
-- **Component Reusability** - DRY principles
-- **Performance** - Optimized bundle size and load times
-- **Accessibility** - WCAG 2.1 AA compliance
-- **Security** - Environment-based secrets management
 
 ---
 
 ## 📸 Screenshots
 
-Explore the MyMentor platform's premium interface, featuring glassmorphism design, smooth animations, and an intuitive user experience.
+<div align="center">
 
-````carousel
 ### 🏠 Hero Section & Brand Identity
 
-The landing page showcases MyMentor's dual-system architecture with a bold hero section, featuring:
-- Premium glassmorphism design with gradient accents
-- Clear value proposition: "The Brain that thinks. The Hands that execute."
-- Prominent call-to-action buttons for immediate engagement
-- Modern typography and brand-aligned color palette (#0066FF, #1E2730, #F5F7FA)
+<img src="./public/screenshots/home page - part 1.png" alt="MyMentor Hero Section" width="100%">
 
-![MyMentor Hero Section](./public/screenshots/home page - part 1.png)
+**Premium Landing Experience**
 
-<!-- slide -->
+The landing page showcases MyMentor's dual-system architecture with a bold hero section, featuring premium glassmorphism design, gradient accents, and the clear value proposition: *"The Brain that thinks. The Hands that execute."*
+
+---
 
 ### 🧠 AI Mentor & Strategic Features
 
-The strategic advisor section demonstrates:
-- Visual representation of the AI Mentor's capabilities
-- Feature cards highlighting contextual memory, strategic frameworks, and goal tracking
-- Smooth scroll-triggered animations powered by GSAP
-- Responsive grid layout with glassmorphic cards
+<img src="./public/screenshots/part 2.png" alt="AI Mentor Features" width="100%">
 
-![AI Mentor Features](./public/screenshots/part 2.png)
+**Strategic Advisor Interface**
 
-<!-- slide -->
+Visual representation of the AI Mentor's capabilities with feature cards highlighting contextual memory, strategic frameworks, and goal tracking. Built with smooth scroll-triggered GSAP animations and responsive glassmorphic cards.
+
+---
 
 ### ⚡ AI Executor & Workflow Automation
 
-The automation engine showcase includes:
-- AI Executor capabilities and workflow orchestration
-- Integration showcase (n8n, Notion, CRM, Calendar)
-- Interactive elements with Framer Motion micro-animations
-- Premium UI components from shadcn/ui and Radix UI
+<img src="./public/screenshots/part 3.png" alt="AI Executor & Integrations" width="100%">
 
-![AI Executor & Integrations](./public/screenshots/part 3.png)
-````
+**Automation Engine Showcase**
+
+AI Executor capabilities with workflow orchestration and integration showcase (n8n, Notion, CRM, Calendar). Features interactive Framer Motion micro-animations and premium shadcn/ui components.
+
+</div>
 
 > [!TIP]
-> The interface features smooth scrolling powered by Lenis, GSAP scroll-triggered animations, and Framer Motion transitions for a premium user experience. All components are built with accessibility in mind using Radix UI primitives.
+> The interface features smooth scrolling powered by **Lenis**, scroll-triggered animations with **GSAP**, and micro-interactions using **Framer Motion** for a premium user experience. All components are built with accessibility in mind using **Radix UI** primitives.
 
 ---
 
