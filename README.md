@@ -106,7 +106,7 @@
 - A strategic advisor that thinks like a seasoned mentor
 - An automation engine that executes like a full team
 
-</td>
+<!-- </td>
 <td width="50%">
 
 ### 💎 **For Developers**
@@ -118,7 +118,7 @@
 - Enterprise security practices
 - Scalable architecture design
 
-</td>
+</td> -->
 </tr>
 </table>
 
@@ -224,12 +224,6 @@ graph TB
 **AI & Automation** - OpenAI GPT-4, n8n, Webhooks, Vector Embeddings
 
 **DevOps** - Git, GitHub, Vercel, ESLint
-
----
-
-
-
----
 
 ---
 
