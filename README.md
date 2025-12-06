@@ -21,17 +21,17 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/yourusername/mymentor/stargazers">
-    <img src="https://img.shields.io/github/stars/yourusername/mymentor?style=for-the-badge&logo=github&color=0066FF" alt="GitHub Stars" />
+  <a href="https://github.com/Imad-Oute/mymentor/stargazers">
+    <img src="https://img.shields.io/github/stars/Imad-Oute/mymentor?style=for-the-badge&logo=github&color=0066FF" alt="GitHub Stars" />
   </a>
-  <a href="https://github.com/yourusername/mymentor/network/members">
-    <img src="https://img.shields.io/github/forks/yourusername/mymentor?style=for-the-badge&logo=github&color=0066FF" alt="GitHub Forks" />
+  <a href="https://github.com/Imad-Oute/mymentor/network/members">
+    <img src="https://img.shields.io/github/forks/Imad-Oute/mymentor?style=for-the-badge&logo=github&color=0066FF" alt="GitHub Forks" />
   </a>
-  <a href="https://github.com/yourusername/mymentor/blob/main/LICENSE">
-    <img src="https://img.shields.io/github/license/yourusername/mymentor?style=for-the-badge&color=0066FF" alt="License" />
+  <a href="https://github.com/Imad-Oute/mymentor/blob/main/LICENSE">
+    <img src="https://img.shields.io/github/license/Imad-Oute/mymentor?style=for-the-badge&color=0066FF" alt="License" />
   </a>
-  <a href="https://github.com/yourusername/mymentor/issues">
-    <img src="https://img.shields.io/github/issues/yourusername/mymentor?style=for-the-badge&color=0066FF" alt="Issues" />
+  <a href="https://github.com/Imad-Oute/mymentor/issues">
+    <img src="https://img.shields.io/github/issues/Imad-Oute/mymentor?style=for-the-badge&color=0066FF" alt="Issues" />
   </a>
 </p>
 
