@@ -1,7 +1,7 @@
 # ============================================
 # Root Level Files (Ignore all except README.md)
 # ============================================
-/*
+*
 !/README.md
 !/src/
 !/public/
