@@ -1,36 +1,79 @@
 <div align="center">
 
-![MyMentor Banner](./public/readmebannerimage.png)
+<img src="./public/readmebannerimage.png" alt="MyMentor Banner" width="100%" />
 
-# MyMentor
+<h1>MyMentor</h1>
 
-### Your AI Co-Pilot for Strategic Execution
+<p align="center">
+  <strong>Your AI Co-Pilot for Strategic Execution</strong>
+</p>
 
-**The Brain that thinks. The Hands that execute.**
+<p align="center">
+  The Brain that thinks. The Hands that execute.
+</p>
 
-An AI-first entrepreneurial operating system that eliminates the two bottlenecks killing 99% of founders: mentorship scarcity and execution scarcity.
+<p align="center">
+  <a href="#-quick-start"><strong>Quick Start</strong></a> ·
+  <a href="#-features"><strong>Features</strong></a> ·
+  <a href="#-architecture"><strong>Architecture</strong></a> ·
+  <a href="#-roadmap"><strong>Roadmap</strong></a> ·
+  <a href="https://mymentor.ai"><strong>Website</strong></a>
+</p>
 
-[Get Started](#getting-started) • [Architecture](#architecture) • [Features](#features) • [Roadmap](#roadmap)
+<p align="center">
+  <a href="https://github.com/yourusername/mymentor/stargazers">
+    <img src="https://img.shields.io/github/stars/yourusername/mymentor?style=for-the-badge&logo=github&color=0066FF" alt="GitHub Stars" />
+  </a>
+  <a href="https://github.com/yourusername/mymentor/network/members">
+    <img src="https://img.shields.io/github/forks/yourusername/mymentor?style=for-the-badge&logo=github&color=0066FF" alt="GitHub Forks" />
+  </a>
+  <a href="https://github.com/yourusername/mymentor/blob/main/LICENSE">
+    <img src="https://img.shields.io/github/license/yourusername/mymentor?style=for-the-badge&color=0066FF" alt="License" />
+  </a>
+  <a href="https://github.com/yourusername/mymentor/issues">
+    <img src="https://img.shields.io/github/issues/yourusername/mymentor?style=for-the-badge&color=0066FF" alt="Issues" />
+  </a>
+</p>
 
----
+<p align="center">
+  <a href="https://react.dev">
+    <img src="https://img.shields.io/badge/React-18.3-61DAFB?style=flat-square&logo=react&logoColor=white" alt="React" />
+  </a>
+  <a href="https://www.typescriptlang.org">
+    <img src="https://img.shields.io/badge/TypeScript-5.8-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  </a>
+  <a href="https://supabase.com">
+    <img src="https://img.shields.io/badge/Supabase-Backend-3ECF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
+  </a>
+  <a href="https://n8n.io">
+    <img src="https://img.shields.io/badge/n8n-Automation-FF6D5A?style=flat-square&logo=n8n&logoColor=white" alt="n8n" />
+  </a>
+</p>
 
 </div>
 
-## Table of Contents
+---
 
-- [About MyMentor](#about-mymentor)
-- [Architecture](#architecture)
-- [Tech Stack](#tech-stack)
-- [Features](#features)
-- [Product Philosophy](#product-philosophy)
-- [Getting Started](#getting-started)
-- [Roadmap](#roadmap)
-- [Contributing](#contributing)
-- [License](#license)
+<p align="center">
+  <strong>An AI-first entrepreneurial operating system that eliminates the two bottlenecks killing 99% of founders:</strong><br/>
+  Mentorship Scarcity and Execution Scarcity.
+</p>
+
+## 📚 Table of Contents
+
+- [💡 About MyMentor](#-about-mymentor)
+- [🏗️ Architecture](#️-architecture)
+- [⚡ Tech Stack](#-tech-stack)
+- [✨ Features](#-features)
+- [🎯 Product Philosophy](#-product-philosophy)
+- [🚀 Quick Start](#-quick-start)
+- [🗺️ Roadmap](#️-roadmap)
+- [🤝 Contributing](#-contributing)
+- [📄 License](#-license)
 
 ---
 
-## About MyMentor
+## 💡 About MyMentor
 
 Most founders fail not from lack of knowledge, but from lack of **strategic guidance** and **execution infrastructure**.
 
@@ -82,7 +125,7 @@ This is the same compounding advantage that elite operators use—now accessible
 
 ---
 
-## Architecture
+## 🏗️ Architecture
 
 MyMentor operates as a unified entrepreneurial OS with two specialized engines:
 
@@ -151,7 +194,7 @@ graph TB
 
 ---
 
-## Tech Stack
+## ⚡ Tech Stack
 
 ### Frontend
 - **React 18** — Modern UI framework
@@ -192,7 +235,7 @@ graph TB
 
 ---
 
-## Features
+## ✨ Features
 
 ### 🧠 AI Mentor Capabilities
 
@@ -276,7 +319,7 @@ graph TB
 
 ---
 
-## Product Philosophy
+## 🎯 Product Philosophy
 
 ### Velocity Equals Survival
 
@@ -306,7 +349,7 @@ It gives you the strategic guidance of a $5000/hour advisor and the execution ca
 
 ---
 
-## Getting Started
+## 🚀 Quick Start
 
 ### Prerequisites
 
@@ -401,7 +444,7 @@ vercel --prod
 
 ---
 
-## Roadmap
+## 🗺️ Roadmap
 
 ### Q1 2025 — Mentor Intelligence Upgrade
 
@@ -441,7 +484,7 @@ Transform MyMentor into the **operating system for entrepreneurship**—where ev
 
 ---
 
-## Contributing
+## 🤝 Contributing
 
 We welcome contributions from the community. Please read our [Contributing Guidelines](CONTRIBUTING.md) before submitting pull requests.
 
@@ -462,7 +505,7 @@ We welcome contributions from the community. Please read our [Contributing Guide
 
 ---
 
-## License
+## 📄 License
 
 MIT License - see [LICENSE](LICENSE) for details.
 
