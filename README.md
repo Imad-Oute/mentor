@@ -176,7 +176,7 @@ graph TB
 
 ### 🏠 Hero Section & Brand Identity
 
-<img src="public/screenshots/home page - part 1.png" alt="MyMentor Hero Section" width="100%">
+<img src="./public/screenshots/home page - part 1.png" alt="MyMentor Hero Section" width="100%">
 
 **Premium Landing Experience**
 
@@ -186,7 +186,7 @@ The landing page showcases MyMentor's dual-system architecture with a bold hero 
 
 ### 🧠 AI Mentor & Strategic Features
 
-<img src="public/screenshots/part 2.png" alt="AI Mentor Features" width="100%">
+<img src="./public/screenshots/part 2.png" alt="AI Mentor Features" width="100%">
 
 **Strategic Advisor Interface**
 
@@ -196,7 +196,7 @@ Visual representation of the AI Mentor's capabilities with feature cards highlig
 
 ### ⚡ AI Executor & Workflow Automation
 
-<img src="public/screenshots/part 3.png" alt="AI Executor & Integrations" width="100%">
+<img src="./public/screenshots/part 3.png" alt="AI Executor & Integrations" width="100%">
 
 **Automation Engine Showcase**
 
