@@ -20,7 +20,7 @@
   <a href="https://mymentor.ai"><strong>Website</strong></a>
 </p>
 
-<p align="center">
+<!-- <p align="center">
   <a href="https://github.com/Imad-Oute/mymentor/stargazers">
     <img src="https://img.shields.io/github/stars/Imad-Oute/mymentor?style=for-the-badge&logo=github&color=0066FF" alt="GitHub Stars" />
   </a>
@@ -33,7 +33,7 @@
   <a href="https://github.com/Imad-Oute/mymentor/issues">
     <img src="https://img.shields.io/github/issues/Imad-Oute/mymentor?style=for-the-badge&color=0066FF" alt="Issues" />
   </a>
-</p>
+</p> -->
 
 <p align="center">
   <a href="https://react.dev">
