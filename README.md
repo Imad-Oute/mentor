@@ -299,17 +299,54 @@ graph TB
 
 ## 📸 Screenshots
 
-<!-- > *Coming soon - Screenshots of the application interface, animations, and key features* -->
-<img src="/public/screenshots/home page - part 1.png" alt="MyMentor Platform Interface">
-<img src="/public/screenshots/part 2.png" alt="MyMentor Platform Interface">
-<img src="/public/screenshots/part 3.png" alt="MyMentor Platform Interface">
+Explore the MyMentor platform's premium interface, featuring glassmorphism design, smooth animations, and an intuitive user experience.
+
+````carousel
+### 🏠 Hero Section & Brand Identity
+
+The landing page showcases MyMentor's dual-system architecture with a bold hero section, featuring:
+- Premium glassmorphism design with gradient accents
+- Clear value proposition: "The Brain that thinks. The Hands that execute."
+- Prominent call-to-action buttons for immediate engagement
+- Modern typography and brand-aligned color palette (#0066FF, #1E2730, #F5F7FA)
+
+![MyMentor Hero Section](./public/screenshots/home page - part 1.png)
+
+<!-- slide -->
+
+### 🧠 AI Mentor & Strategic Features
+
+The strategic advisor section demonstrates:
+- Visual representation of the AI Mentor's capabilities
+- Feature cards highlighting contextual memory, strategic frameworks, and goal tracking
+- Smooth scroll-triggered animations powered by GSAP
+- Responsive grid layout with glassmorphic cards
+
+![AI Mentor Features](./public/screenshots/part 2.png)
+
+<!-- slide -->
+
+### ⚡ AI Executor & Workflow Automation
+
+The automation engine showcase includes:
+- AI Executor capabilities and workflow orchestration
+- Integration showcase (n8n, Notion, CRM, Calendar)
+- Interactive elements with Framer Motion micro-animations
+- Premium UI components from shadcn/ui and Radix UI
+
+![AI Executor & Integrations](./public/screenshots/part 3.png)
+````
+
+> [!TIP]
+> The interface features smooth scrolling powered by Lenis, GSAP scroll-triggered animations, and Framer Motion transitions for a premium user experience. All components are built with accessibility in mind using Radix UI primitives.
+
 ---
 
 ## � License
 
 This project is a **personal portfolio piece** and is not licensed for commercial use or redistribution.
 
-**© 2024 Imad Oute. All rights reserved.**
+**© 2025 Imad Oute. All rights reserved.**
 
 For inquiries about the project or potential collaborations, please contact me directly.
 
