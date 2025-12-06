@@ -1,5 +1,7 @@
 <div align="center">
 
+![MyMentor Banner](./public/readmebannerimage.png)
+
 # MyMentor
 
 ### Your AI Co-Pilot for Strategic Execution
@@ -84,46 +86,58 @@ This is the same compounding advantage that elite operators use—now accessible
 
 MyMentor operates as a unified entrepreneurial OS with two specialized engines:
 
-```
-┌─────────────────────────────────────────────────────────────┐
-│                        USER INPUT                            │
-│                  (Goals, Questions, Tasks)                   │
-└────────────────────────┬────────────────────────────────────┘
-                         │
-                         ▼
-┌─────────────────────────────────────────────────────────────┐
-│                   AI MENTOR (Strategy Engine)                │
-│  ┌──────────────────────────────────────────────────────┐   │
-│  │ • Contextual Memory        • Strategic Frameworks    │   │
-│  │ • Performance Analysis     • Goal Tracking           │   │
-│  │ • Knowledge Base           • Accountability          │   │
-│  └──────────────────────────────────────────────────────┘   │
-└────────────────────────┬────────────────────────────────────┘
-                         │
-                         ▼
-┌─────────────────────────────────────────────────────────────┐
-│                 AI EXECUTOR (Workflow Engine)                │
-│  ┌──────────────────────────────────────────────────────┐   │
-│  │ • n8n Automation          • Task Orchestration       │   │
-│  │ • Research & Drafting     • Data Processing          │   │
-│  │ • Scheduling              • Workflow Management      │   │
-│  └──────────────────────────────────────────────────────┘   │
-└────────────────────────┬────────────────────────────────────┘
-                         │
-                         ▼
-┌─────────────────────────────────────────────────────────────┐
-│              TOOLS & INTEGRATIONS                            │
-│  ┌──────────────────────────────────────────────────────┐   │
-│  │ Notion • CRM • Calendar • Email • Databases          │   │
-│  │ APIs • Webhooks • Custom Workflows                   │   │
-│  └──────────────────────────────────────────────────────┘   │
-└────────────────────────┬────────────────────────────────────┘
-                         │
-                         ▼
-┌─────────────────────────────────────────────────────────────┐
-│                    FEEDBACK LOOP                             │
-│         (Results → Analysis → Strategy Refinement)           │
-└─────────────────────────────────────────────────────────────┘
+```mermaid
+%%{init: {'theme':'base', 'themeVariables': { 'primaryColor':'#0066FF','primaryTextColor':'#F5F7FA','primaryBorderColor':'#0066FF','lineColor':'#0066FF','secondaryColor':'#1E2730','tertiaryColor':'#DDE1E6','background':'#1E2730','mainBkg':'#1E2730','secondBkg':'#0066FF','tertiaryBkg':'#DDE1E6','textColor':'#F5F7FA','fontSize':'16px'}}}%%
+
+graph TB
+    A[👤 USER INPUT<br/>Goals • Questions • Tasks] --> B
+    
+    B[🧠 AI MENTOR<br/>Strategy Engine]
+    B --> B1[Contextual Memory]
+    B --> B2[Strategic Frameworks]
+    B --> B3[Performance Analysis]
+    B --> B4[Goal Tracking]
+    
+    B --> C[⚡ AI EXECUTOR<br/>Workflow Engine]
+    
+    C --> C1[n8n Automation]
+    C --> C2[Task Orchestration]
+    C --> C3[Research & Drafting]
+    C --> C4[Workflow Management]
+    
+    C --> D[🔌 TOOLS & INTEGRATIONS]
+    
+    D --> D1[Notion]
+    D --> D2[CRM]
+    D --> D3[Calendar]
+    D --> D4[Email]
+    D --> D5[APIs & Webhooks]
+    
+    D --> E[🔄 FEEDBACK LOOP<br/>Results → Analysis → Refinement]
+    
+    E --> B
+    
+    style A fill:#0066FF,stroke:#0066FF,stroke-width:3px,color:#F5F7FA
+    style B fill:#0066FF,stroke:#0066FF,stroke-width:3px,color:#F5F7FA
+    style C fill:#0066FF,stroke:#0066FF,stroke-width:3px,color:#F5F7FA
+    style D fill:#1E2730,stroke:#0066FF,stroke-width:2px,color:#F5F7FA
+    style E fill:#0066FF,stroke:#0066FF,stroke-width:3px,color:#F5F7FA
+    
+    style B1 fill:#1E2730,stroke:#DDE1E6,stroke-width:1px,color:#F5F7FA
+    style B2 fill:#1E2730,stroke:#DDE1E6,stroke-width:1px,color:#F5F7FA
+    style B3 fill:#1E2730,stroke:#DDE1E6,stroke-width:1px,color:#F5F7FA
+    style B4 fill:#1E2730,stroke:#DDE1E6,stroke-width:1px,color:#F5F7FA
+    
+    style C1 fill:#1E2730,stroke:#DDE1E6,stroke-width:1px,color:#F5F7FA
+    style C2 fill:#1E2730,stroke:#DDE1E6,stroke-width:1px,color:#F5F7FA
+    style C3 fill:#1E2730,stroke:#DDE1E6,stroke-width:1px,color:#F5F7FA
+    style C4 fill:#1E2730,stroke:#DDE1E6,stroke-width:1px,color:#F5F7FA
+    
+    style D1 fill:#1E2730,stroke:#DDE1E6,stroke-width:1px,color:#F5F7FA
+    style D2 fill:#1E2730,stroke:#DDE1E6,stroke-width:1px,color:#F5F7FA
+    style D3 fill:#1E2730,stroke:#DDE1E6,stroke-width:1px,color:#F5F7FA
+    style D4 fill:#1E2730,stroke:#DDE1E6,stroke-width:1px,color:#F5F7FA
+    style D5 fill:#1E2730,stroke:#DDE1E6,stroke-width:1px,color:#F5F7FA
 ```
 
 ### Data Flow
