@@ -1,4 +1,22 @@
 # ============================================
+# Root Level Files (Ignore all except README.md)
+# ============================================
+/*
+!/README.md
+!/src/
+!/public/
+!/index.html
+!/.gitignore
+!/.env.example
+!/package.json
+!/package-lock.json
+!/tsconfig.json
+!/vite.config.ts
+!/tailwind.config.ts
+!/postcss.config.js
+!/eslint.config.js
+
+# ============================================
 # Environment Variables & Secrets
 # ============================================
 .env
