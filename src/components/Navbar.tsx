@@ -84,9 +84,9 @@ const Navbar = ({ variant = "marketing" }: NavbarProps) => {
   ];
 
   // Only show dashboard link if authenticated
-  if (user) {
-    navLinks.push({ to: "/dashboard", label: "Dashboard" });
-  }
+  // if (user) {
+  //   navLinks.push({ to: "/dashboard", label: "Dashboard" });
+  // }
 
   const getInitials = (name?: string, email?: string) => {
     if (name) {
@@ -109,22 +109,28 @@ const Navbar = ({ variant = "marketing" }: NavbarProps) => {
 
   const navWrapperClasses =
     isAppVariant && !isScrolled
-      ? "bg-background border-b border-border"
+      ? "glass-subtle border-b border-border/50"
       : isScrolled || isAppVariant
-        ? "bg-background/80 backdrop-blur-lg border-b border-border"
+        ? "glass-strong border-b border-border/50 shadow-premium"
         : "bg-transparent";
 
-  const mobileMenuBackground = isAppVariant ? "bg-background" : "";
+  const mobileMenuBackground = isAppVariant ? "glass" : "glass-subtle";
 
   return (
     <nav
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${navWrapperClasses}`}
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${navWrapperClasses}`}
     >
       <div className={isAppVariant ? "px-6" : "container mx-auto px-4"}>
         <div className="flex items-center justify-between h-16 md:h-20">
-          <Link to="/" className="flex items-center space-x-2">
-            <img src="/logo.png" alt="MyMentor Logo" className="h-8 w-auto" />
-            <span className="text-xl font-bold">MyMentor</span>
+          <Link to="/" className="flex items-center space-x-2 group">
+            <img
+              src="/logo.png"
+              alt="MyMentor Logo"
+              className="h-8 w-auto transition-transform group-hover:scale-110 duration-300"
+            />
+            <span className="text-xl font-bold bg-gradient-to-r from-foreground to-foreground/80 bg-clip-text">
+              MyMentor
+            </span>
           </Link>
 
           {/* Desktop Navigation */}
@@ -133,10 +139,14 @@ const Navbar = ({ variant = "marketing" }: NavbarProps) => {
               <Link
                 key={link.to}
                 to={link.to}
-                className={`text-sm font-medium transition-colors ${location.pathname === link.to ? "text-primary" : "text-muted-foreground"
-                  } ${isAppVariant ? "hover:text-primary" : "hover:text-primary"}`}
+                className={`text-sm font-medium transition-all duration-300 relative group ${location.pathname === link.to
+                  ? "text-primary"
+                  : "text-muted-foreground hover:text-foreground"
+                  }`}
               >
                 {link.label}
+                <span className={`absolute -bottom-1 left-0 h-0.5 bg-primary transition-all duration-300 ${location.pathname === link.to ? 'w-full' : 'w-0 group-hover:w-full'
+                  }`} />
               </Link>
             ))}
           </div>
@@ -156,9 +166,6 @@ const Navbar = ({ variant = "marketing" }: NavbarProps) => {
             </div>
           ) : !isAppVariant && user ? (
             <div className="hidden md:flex items-center space-x-4">
-              <Button variant="ghost" size="sm" asChild>
-                <Link to="/dashboard">Dashboard</Link>
-              </Button>
               <AvatarMenu />
             </div>
           ) : null}

@@ -9,9 +9,8 @@ interface LayoutProps {
 
 const Layout = ({ children }: LayoutProps) => {
   const location = useLocation();
-  const isDashboardRoute = location.pathname.startsWith("/dashboard");
-  const isProfilePage = location.pathname === "/app/profile";
-  const shouldShowNavbarFooter = !isDashboardRoute && !isProfilePage;
+  const isDashboardRoute = location.pathname.startsWith("/dashboard") || location.pathname.startsWith("/app");
+  const shouldShowNavbarFooter = !isDashboardRoute;
 
   return (
     <div className={`${isDashboardRoute ? "h-screen overflow-hidden" : "min-h-screen"} flex flex-col`}>

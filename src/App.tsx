@@ -6,6 +6,7 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { AuthProvider } from "@/context/AuthContext";
 import { useSmoothScroll } from "@/hooks/useSmoothScroll";
 import { ScrollProgress } from "@/components/ui/scroll-progress";
+import { MotionProvider } from "@/providers/MotionProvider";
 import Layout from "./components/Layout";
 import AppRoutes from "./AppRoutes";
 
@@ -32,7 +33,9 @@ const App = () => (
       <Sonner />
       <BrowserRouter>
         <AuthProvider>
-          <AppContent />
+          <MotionProvider>
+            <AppContent />
+          </MotionProvider>
         </AuthProvider>
       </BrowserRouter>
     </TooltipProvider>
