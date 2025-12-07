@@ -1,244 +1,249 @@
-import { motion } from "framer-motion";
-import { Button } from "@/components/ui/button";
-import { Card } from "@/components/ui/card";
-import { Check, ArrowRight } from "lucide-react";
-import { Link } from "react-router-dom";
+import { useState } from 'react';
+import { motion } from 'framer-motion';
+import { Button } from '@/components/ui/button';
+import { ArrowRight, Sparkles } from 'lucide-react';
+import { Link } from 'react-router-dom';
+import { ScrollReveal } from '@/components/motion/ScrollReveal';
+import { PricingToggle } from '@/components/pricing/PricingToggle';
+import { PricingCard } from '@/components/pricing/PricingCard';
+import { ComparisonTable } from '@/components/pricing/ComparisonTable';
 
 const Pricing = () => {
+  const [isYearly, setIsYearly] = useState(false);
+
   const plans = [
     {
-      name: "Free",
-      price: "$0",
-      description: "Perfect for exploring MyMentor",
+      name: 'Starter Pack',
+      monthlyPrice: 29,
+      yearlyPrice: 23,
+      description: 'Perfect for getting started',
       features: [
-        "Limited AI Mentor conversations",
-        "2 automated tasks per day",
-        "Basic goal tracking",
-        "Community support",
-        "7-day conversation history"
+        'Basic AI Mentor',
+        '1 project',
+        'Limited frameworks',
+        'Weekly insights',
+        '3 integrations',
+        '5 automations/mo',
+        'Community access',
       ],
-      cta: "Start Free",
-      highlighted: false
+      ctaText: 'Start Free Trial',
+      ctaLink: '/signup',
     },
     {
-      name: "Pro",
-      price: "$49",
-      period: "/month",
-      description: "For serious performers",
+      name: 'Pro',
+      monthlyPrice: 79,
+      yearlyPrice: 63,
+      description: 'For ambitious founders',
       features: [
-        "Unlimited AI Mentor access",
-        "Unlimited task automation",
-        "Advanced analytics & insights",
-        "Priority support",
-        "Unlimited conversation history",
-        "Custom mentor training",
-        "n8n workflow integrations",
-        "API access"
+        'Everything in Starter +',
+        'Advanced personalization',
+        'Unlimited projects',
+        'Deep memory',
+        'Blueprint generator',
+        'Basic AI Executor',
+        '50 automations/mo',
+        'CRM/email integrations',
+        'KPI dashboard',
+        'Weekly performance review',
       ],
-      cta: "Get Started",
-      highlighted: true
+      ctaText: 'Get Started',
+      ctaLink: '/signup',
     },
     {
-      name: "Enterprise",
-      price: "Custom",
-      description: "For teams and organizations",
+      name: 'Scale',
+      monthlyPrice: 199,
+      yearlyPrice: 159,
+      description: 'For scaling operations',
       features: [
-        "Everything in Pro",
-        "Team accounts & management",
-        "Custom AI model training",
-        "Dedicated success manager",
-        "SLA guarantees",
-        "Advanced security & compliance",
-        "White-label options",
-        "Custom integrations"
+        'Everything in Pro +',
+        'Full AI Mentor',
+        'Full AI Executor',
+        'Unlimited automations',
+        'Workflow orchestration',
+        'Fine-tuned intelligence model',
+        'Team mode (2 seats)',
+        'Execution playbooks',
+        'AI research agent',
+        'Priority support',
       ],
-      cta: "Contact Sales",
-      highlighted: false
-    }
-  ];
-
-  const comparisonFeatures = [
-    { feature: "AI Mentor Conversations", free: "10/day", pro: "Unlimited", enterprise: "Unlimited" },
-    { feature: "Task Automation", free: "2/day", pro: "Unlimited", enterprise: "Unlimited" },
-    { feature: "Goal Tracking", free: "Basic", pro: "Advanced", enterprise: "Advanced" },
-    { feature: "Conversation History", free: "7 days", pro: "Unlimited", enterprise: "Unlimited" },
-    { feature: "Analytics", free: "—", pro: "✓", enterprise: "✓" },
-    { feature: "Priority Support", free: "—", pro: "✓", enterprise: "✓" },
-    { feature: "API Access", free: "—", pro: "✓", enterprise: "✓" },
-    { feature: "Team Management", free: "—", pro: "—", enterprise: "✓" },
-    { feature: "Custom Training", free: "—", pro: "—", enterprise: "✓" },
-    { feature: "SLA", free: "—", pro: "—", enterprise: "✓" }
+      isRecommended: true,
+      ctaText: 'Start Scaling',
+      ctaLink: '/signup',
+    },
+    {
+      name: 'Enterprise',
+      monthlyPrice: 'Custom',
+      yearlyPrice: 'Custom',
+      description: 'For organizations',
+      features: [
+        'Everything in Scale +',
+        'Unlimited seats',
+        'Dedicated architect',
+        'Done-for-you automation systems',
+        'Custom integrations',
+        'Private endpoints',
+        'Advanced security & compliance',
+        '24/7 support',
+      ],
+      ctaText: 'Contact Sales',
+      ctaLink: '/contact',
+    },
   ];
 
   return (
-    <div className="min-h-screen pt-20">
+    <div className="min-h-screen pt-20 overflow-hidden">
       {/* Hero */}
-      <section className="py-20 px-4">
-        <div className="container mx-auto max-w-6xl">
+      <section className="relative py-24 px-4">
+        <div className="absolute inset-0 bg-gradient-to-b from-primary/5 via-transparent to-transparent" />
+
+        {/* Decorative blobs */}
+        <motion.div
+          className="absolute top-0 right-1/4 w-96 h-96 bg-primary/10 rounded-full blur-3xl"
+          animate={{
+            scale: [1, 1.2, 1],
+            opacity: [0.3, 0.5, 0.3],
+          }}
+          transition={{
+            duration: 8,
+            repeat: Infinity,
+            ease: 'easeInOut',
+          }}
+        />
+
+        <div className="container mx-auto max-w-7xl relative z-10">
           <motion.div
-            className="text-center space-y-6"
-            initial={{ opacity: 0, y: 20 }}
+            className="text-center space-y-6 mb-16"
+            initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6 }}
+            transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
           >
-            <h1 className="text-5xl md:text-6xl font-bold">
-              Start Free. <span className="text-gradient">Scale with You.</span>
+            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass-subtle border border-primary/20 mb-4">
+              <Sparkles className="w-4 h-4 text-primary" />
+              <span className="text-sm font-medium text-primary">Transparent Pricing</span>
+            </div>
+
+            <h1 className="text-5xl md:text-7xl font-bold tracking-tight">
+              Invest in Your
+              <br />
+              <span className="text-gradient-primary">Execution Power</span>
             </h1>
-            <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-              Choose the plan that fits your ambition. Upgrade anytime as you grow.
+
+            <p className="text-xl md:text-2xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
+              Start free. Scale as you grow. Cancel anytime.
             </p>
           </motion.div>
+
+          <PricingToggle isYearly={isYearly} onToggle={() => setIsYearly(!isYearly)} />
         </div>
       </section>
 
       {/* Pricing Cards */}
       <section className="py-12 px-4">
-        <div className="container mx-auto max-w-6xl">
-          <div className="grid md:grid-cols-3 gap-8">
+        <div className="container mx-auto max-w-7xl">
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
             {plans.map((plan, index) => (
-              <motion.div
-                key={index}
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.6, delay: index * 0.1 }}
-                className={plan.highlighted ? "md:-mt-8" : ""}
-              >
-                <Card
-                  className={`p-8 h-full flex flex-col ${
-                    plan.highlighted
-                      ? "gradient-border shadow-glow"
-                      : "border-border"
-                  }`}
-                >
-                  {plan.highlighted && (
-                    <div className="text-center mb-4">
-                      <span className="inline-block px-3 py-1 text-xs font-semibold rounded-full bg-gradient-primary text-white">
-                        Most Popular
-                      </span>
-                    </div>
-                  )}
-                  
-                  <div className="text-center mb-6">
-                    <h3 className="text-2xl font-bold mb-2">{plan.name}</h3>
-                    <div className="flex items-baseline justify-center">
-                      <span className="text-4xl font-bold">{plan.price}</span>
-                      {plan.period && (
-                        <span className="text-muted-foreground ml-1">{plan.period}</span>
-                      )}
-                    </div>
-                    <p className="text-sm text-muted-foreground mt-2">{plan.description}</p>
-                  </div>
-
-                  <ul className="space-y-3 mb-8 flex-grow">
-                    {plan.features.map((feature, i) => (
-                      <li key={i} className="flex items-start">
-                        <Check className="h-5 w-5 text-accent mr-2 mt-0.5 flex-shrink-0" />
-                        <span className="text-sm">{feature}</span>
-                      </li>
-                    ))}
-                  </ul>
-
-                  <Button
-                    size="lg"
-                    className={
-                      plan.highlighted
-                        ? "bg-gradient-primary hover:shadow-glow w-full"
-                        : "w-full"
-                    }
-                    variant={plan.highlighted ? "default" : "outline"}
-                    asChild
-                  >
-                    <Link to={plan.name === "Enterprise" ? "/contact" : "/signup"}>
-                      {plan.cta}
-                    </Link>
-                  </Button>
-                </Card>
-              </motion.div>
+              <PricingCard
+                key={plan.name}
+                {...plan}
+                isYearly={isYearly}
+                delay={index * 0.1}
+              />
             ))}
           </div>
         </div>
       </section>
 
       {/* Feature Comparison */}
-      <section className="py-20 px-4 bg-gradient-subtle">
-        <div className="container mx-auto max-w-6xl">
-          <motion.div
-            className="text-center space-y-4 mb-16"
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
-          >
-            <h2 className="text-4xl font-bold">Feature Comparison</h2>
-            <p className="text-xl text-muted-foreground">
-              See what's included in each plan
-            </p>
-          </motion.div>
+      <section className="py-24 px-4 relative">
+        <div className="absolute inset-0 bg-gradient-subtle opacity-50" />
 
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
-          >
-            <Card className="overflow-hidden">
-              <div className="overflow-x-auto">
-                <table className="w-full">
-                  <thead>
-                    <tr className="border-b border-border">
-                      <th className="text-left p-4 font-semibold">Feature</th>
-                      <th className="text-center p-4 font-semibold">Free</th>
-                      <th className="text-center p-4 font-semibold">Pro</th>
-                      <th className="text-center p-4 font-semibold">Enterprise</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    {comparisonFeatures.map((item, index) => (
-                      <tr key={index} className="border-b border-border last:border-0">
-                        <td className="p-4 text-sm">{item.feature}</td>
-                        <td className="p-4 text-center text-sm text-muted-foreground">
-                          {item.free}
-                        </td>
-                        <td className="p-4 text-center text-sm">{item.pro}</td>
-                        <td className="p-4 text-center text-sm">{item.enterprise}</td>
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
+        <div className="container mx-auto max-w-7xl relative z-10">
+          <ScrollReveal>
+            <div className="text-center space-y-4 mb-16">
+              <h2 className="text-4xl md:text-5xl font-bold">
+                Complete Feature Breakdown
+              </h2>
+              <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
+                Every detail, transparently compared
+              </p>
+            </div>
+          </ScrollReveal>
+
+          <ComparisonTable />
+        </div>
+      </section>
+
+      {/* FAQ Preview */}
+      <section className="py-24 px-4">
+        <div className="container mx-auto max-w-4xl">
+          <ScrollReveal>
+            <div className="glass-strong rounded-premium-xl p-8 md:p-12 border border-border/50">
+              <h3 className="text-2xl md:text-3xl font-bold mb-6 text-center">
+                Questions?
+              </h3>
+              <div className="space-y-6">
+                <div>
+                  <h4 className="font-semibold mb-2">Can I switch plans anytime?</h4>
+                  <p className="text-muted-foreground text-sm">
+                    Yes. Upgrade or downgrade instantly. Changes take effect immediately.
+                  </p>
+                </div>
+                <div>
+                  <h4 className="font-semibold mb-2">What's included in the free trial?</h4>
+                  <p className="text-muted-foreground text-sm">
+                    Full access to your chosen plan for 14 days. No credit card required.
+                  </p>
+                </div>
+                <div>
+                  <h4 className="font-semibold mb-2">How does billing work?</h4>
+                  <p className="text-muted-foreground text-sm">
+                    Monthly or annual billing. Annual saves 20%. Cancel anytime, no questions asked.
+                  </p>
+                </div>
               </div>
-            </Card>
-          </motion.div>
+            </div>
+          </ScrollReveal>
         </div>
       </section>
 
       {/* CTA */}
-      <section className="py-20 px-4">
+      <section className="py-24 px-4">
         <div className="container mx-auto max-w-4xl">
-          <motion.div
-            className="text-center space-y-8 p-12 rounded-2xl bg-gradient-primary"
-            initial={{ opacity: 0, scale: 0.95 }}
-            whileInView={{ opacity: 1, scale: 1 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
-          >
-            <h2 className="text-4xl md:text-5xl font-bold text-white">
-              Ready to Get Started?
-            </h2>
-            <p className="text-xl text-white/90">
-              Join thousands of high-performers using AI to achieve more.
-            </p>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Button size="lg" variant="secondary" className="text-lg px-8" asChild>
-                <Link to="/signup">
-                  Start Free Trial <ArrowRight className="ml-2 h-5 w-5" />
-                </Link>
-              </Button>
-              <Button size="lg" variant="outline" className="text-lg px-8 border-white text-white hover:bg-white/10" asChild>
-                <Link to="/contact">Talk to Sales</Link>
-              </Button>
+          <ScrollReveal>
+            <div className="text-center space-y-8 p-12 rounded-premium-2xl animated-gradient shadow-premium-xl relative overflow-hidden group">
+              <div className="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors duration-500" />
+
+              <div className="relative z-10">
+                <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">
+                  Ready to Execute?
+                </h2>
+                <p className="text-xl text-white/90 max-w-2xl mx-auto mb-8">
+                  Join founders who've automated 10,000+ hours of work with MyMentor.
+                </p>
+                <div className="flex flex-col sm:flex-row gap-4 justify-center">
+                  <Button
+                    size="lg"
+                    variant="secondary"
+                    className="text-lg px-8 h-14 shadow-premium-lg hover:scale-105 transition-transform duration-300"
+                    asChild
+                  >
+                    <Link to="/signup">
+                      Start Free Trial
+                      <ArrowRight className="ml-2 h-5 w-5" />
+                    </Link>
+                  </Button>
+                  <Button
+                    size="lg"
+                    variant="outline"
+                    className="text-lg px-8 h-14 border-2 border-white text-white hover:bg-white hover:text-primary transition-all duration-300"
+                    asChild
+                  >
+                    <Link to="/contact">Talk to Sales</Link>
+                  </Button>
+                </div>
+              </div>
             </div>
-          </motion.div>
+          </ScrollReveal>
         </div>
       </section>
     </div>
