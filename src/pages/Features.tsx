@@ -43,7 +43,7 @@ const Features = () => {
 
   const technologies = [
     {
-      name: "Huawei Cloud",
+      name: "NoStack",
       description: "Enterprise-grade infrastructure for reliability and scale"
     },
     {
@@ -51,12 +51,12 @@ const Features = () => {
       description: "Real-time database and authentication powered by PostgreSQL"
     },
     {
-      name: "n8n Automation",
+      name: "AI Automation",
       description: "Flexible workflow automation for endless possibilities"
     },
     {
       name: "Advanced AI Models",
-      description: "GPT-4 and Huawei Pangu for intelligent responses"
+      description: "GPT-4 and Gemini 3 for intelligent responses"
     }
   ];
 
