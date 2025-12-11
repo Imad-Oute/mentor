@@ -265,7 +265,7 @@ Founder & Developer
 
 <div align="center">
 
-### ⭐ If you find this project valuable, consider giving it two stars!
+### ⭐ If you find this project valuable, consider giving it a star!
 
 **Built for the founders who have no safety net — but infinite potential.**
 
